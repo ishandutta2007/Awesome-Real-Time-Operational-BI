@@ -102,7 +102,21 @@ Star the repo ⭐ if you find it useful!
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Real-Time-Operational-BI&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Real-Time-Operational-BI&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Real-Time-Operational-BI&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Real-Time-Operational-BI&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Real-Time-Operational-BI&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Real-Time-Operational-BI&type=date&legend=top-left)
+
+--- 
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with colleagues and peers
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and comprehensive. Thank you! 🙏
 
 ---
 
