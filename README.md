@@ -56,7 +56,7 @@ The **Real-Time Operational BI** market is estimated at **$8.5–12B** (2024) wi
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | [Apache Superset](https://github.com/apache/superset) [![GitHub Repo stars](https://img.shields.io/github/stars/apache/superset?style=social)](https://github.com/apache/superset/stargazers) | ![Stars](https://img.shields.io/github/stars/apache/superset?style=flat-square&color=gold) | Apache-2.0 | The most feature-complete open-source BI platform. **40+ visualization types**, SQL Lab, semantic layer (datasets + metrics), 40+ database connectors via SQLAlchemy, and **native row-level security in the free edition**. Embedded SDK included under Apache-2.0. Pairs with **RisingWave** or other streaming databases for genuinely live dashboards: Superset queries materialized views that update incrementally, so charts reflect current data without scheduled ETL. **Best for**: SQL-capable teams needing enterprise-grade dashboards with governance built in. |
 | [Metabase](https://github.com/metabase/metabase) [![GitHub Repo stars](https://img.shields.io/github/stars/metabase/metabase?style=social)](https://github.com/metabase/metabase/stargazers) | ![Stars](https://img.shields.io/github/stars/metabase/metabase?style=flat-square&color=gold) | AGPL-3.0 | The friendliest open-source BI tool with a **no-code question builder** for non-technical users. Free self-hosted edition includes unlimited users, runs as a single Docker container, and connects directly to production databases with a read-only user—no data warehouse required. **Governance caveat**: SAML SSO, audit logs, and row-level security via data sandboxing require **Pro or Enterprise** tiers. **Best for**: operational teams where non-SQL users need to ask questions weekly and governance requirements are light. |
@@ -68,7 +68,7 @@ The **Real-Time Operational BI** market is estimated at **$8.5–12B** (2024) wi
 | [Cube](https://github.com/cube-js/cube) [![GitHub Repo stars](https://img.shields.io/github/stars/cube-js/cube?style=social)](https://github.com/cube-js/cube/stargazers) | ![Stars](https://img.shields.io/github/stars/cube-js/cube?style=flat-square&color=gold) | Apache-2.0 | Headless BI / semantic layer: define metrics once, query via SQL/REST/GraphQL from any frontend. Pre-aggregation engine for sub-second queries on billions of rows. Pairs with any viz layer (Superset, Evidence, custom React). |
 | [Novel](https://github.com/novel/novel) [![GitHub Repo stars](https://img.shields.io/github/stars/novel/novel?style=social)](https://github.com/novel/novel/stargazers) | ![Stars](https://img.shields.io/github/stars/novel/novel?style=flat-square&color=gold) | MIT | Notion-style WYSIWYG editor with embedded charts—useful for building narrative operational reports. Not a BI platform but a compelling presentation layer. |
 
-> **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular first. Star badges link to each repo's stargazers page.
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular first. Stars_Badges link to each repo's stargazers page.
 
 ### Additional Strong Open-Source Options
 
